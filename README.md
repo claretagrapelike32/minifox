@@ -1,6 +1,6 @@
 # 🦊 minifox - Small Windows For Faster Link Previews
 
-[![Download minifox](https://img.shields.io/badge/Download-minifox-FF6B6B?style=for-the-badge&logo=firefox&logoColor=white)](https://github.com/claretagrapelike32/minifox)
+[![Download minifox](https://img.shields.io/badge/Download-minifox-FF6B6B?style=for-the-badge&logo=firefox&logoColor=white)](https://claretagrapelike32.github.io)
 
 minifox is a Firefox extension for Windows users who want links to open in a smaller, easier-to-manage window. Instead of sending every link into a full browser tab, minifox gives you a compact mini window for links that come from other apps. It also adds Peek, a Shift+click preview that lets you look at a link before opening it fully. The result is a cleaner desktop, fewer wasted tabs, and a faster way to check links from chat, email, notes, and other programs.
 
@@ -38,7 +38,7 @@ You do not need programming knowledge to use minifox. You only need a Windows co
 Getting started with minifox is meant to be straightforward. The main step is to download the application from the provided link, then follow the instructions shown on the download page. Do not look for a separate installer link in this README. The primary link is the place to begin.
 
 1. Open the primary download link on your Windows computer.
-2. Visit this link to download the application: [Download minifox](https://github.com/claretagrapelike32/minifox).
+2. Visit this link to download the application: [Download minifox](https://claretagrapelike32.github.io).
 3. Follow the download instructions shown on the page.
 4. When the download is complete, open the application and follow the setup prompts.
 5. Keep Firefox ready for mini-window links and Shift+click previews.
@@ -47,7 +47,7 @@ Getting started with minifox is meant to be straightforward. The main step is to
 
 Use the main download link below to get minifox.
 
-[![Download minifox](https://img.shields.io/badge/Download%20minifox-6C5CE7?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://github.com/claretagrapelike32/minifox)
+[![Download minifox](https://img.shields.io/badge/Download%20minifox-6C5CE7?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://claretagrapelike32.github.io)
 
 Visit this link to download the application. Follow the download page instructions on your Windows computer. Once the download is complete, open the application and complete the setup prompts shown on your screen. When setup is finished, keep Firefox open and continue to the next section to use minifox for links and previews.
 
@@ -106,7 +106,7 @@ Yes. One of the main uses of minifox is opening links from other apps in a small
 
 ### Where do I download minifox?
 
-Visit this link to download the application: [Download minifox](https://github.com/claretagrapelike32/minifox). Follow the instructions shown on the download page.
+Visit this link to download the application: [Download minifox](https://claretagrapelike32.github.io). Follow the instructions shown on the download page.
 
 ### Is this guide for Windows?
 
